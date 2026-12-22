@@ -64,7 +64,7 @@
 
 ```bash
 python3 -m pip install -r requirements.txt
-python3 pipeline/sync.py --offline
+python3 -m pipeline.sync --offline
 python3 -m pytest pipeline/tests -q
 node pipeline/tests/lookup.test.mjs
 python3 -m http.server -d site 8000
@@ -73,7 +73,7 @@ python3 -m http.server -d site 8000
 完整同步（會連網、需要 `pdftotext`，套件名稱 `poppler-utils`）：
 
 ```bash
-python3 pipeline/sync.py
+python3 -m pipeline.sync
 ```
 
 ## 請倉庫擁有者打開 Pages

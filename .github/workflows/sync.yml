@@ -32,7 +32,7 @@ jobs:
           sudo apt-get install -y poppler-utils
           python -m pip install -r requirements.txt
       - name: 下載、比對、寫入快照
-        run: python pipeline/sync.py --trigger "${{ github.event_name }}"
+        run: python -m pipeline.sync --trigger "${{ github.event_name }}"
       - name: 測試查詢規則
         run: |
           python -m pytest pipeline/tests -q
