@@ -28,3 +28,9 @@ def test_documented_and_workflow_invocations_use_module():
         text = path.read_text(encoding="utf-8")
         assert "pipeline/sync.py" not in text, f"{path.name} still invokes pipeline/sync.py as a script"
         assert "-m pipeline.sync" in text, f"{path.name} should invoke python -m pipeline.sync"
+
+
+def test_pr_workflow_skips_stale_snapshot_push():
+    text = (ROOT / ".github" / "workflows" / "test.yml").read_text(encoding="utf-8")
+    assert "poppler-utils" in text
+    assert "site_stale" in text
