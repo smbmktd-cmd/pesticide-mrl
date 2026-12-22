@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-22T09:17:57+08:00",
+  "synced_at": "2026-12-22T09:19:06+08:00",
   "law_amended_on": "2026-04-21",
   "dataset_updated_at": null,
   "counts": {
@@ -15,7 +15,7 @@
     "缺字未修": 0
   },
   "warnings": [
-    "消費者專區本次無法連線（SSLError: HTTPSConnectionPool(host='consumer.fda.gov.tw', port=443): Max retries exceeded with url: /Law/PesticideList.aspx?nodeID=520&tk=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))）。容許量與禁用名單沿用 2026-11-26T09:40:00+08:00 的成功下載，沒有改用開放資料 CSV。",
+    "消費者專區本次無法連線（SSLError: HTTPSConnectionPool(host='consumer.fda.gov.tw', port=443): Max retries exceeded with url: /Law/PesticideList.aspx?nodeID=520&tk=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))）。容許量與禁用名單沿用 2026-11-26T09:40:00+08:00 的成功下載，沒有改用開放資料 CSV。",
     "附表一至附表四採用消費者專區；開放資料 CSV 只作交叉比對。",
     "附表一 Clothianidin＋竹筍 重複 2 列且限值相同，查詢採用一列",
     "開放資料 CSV 回應沒有 Last-Modified，資料集更新時間無法從表頭取得；請以法規修正日與本次同步時間為準。",
@@ -82,7 +82,8 @@
     "附表四開放資料缺少（已補進消費者專區）：滴滴／Dichloropropene",
     "附表四開放資料多出未採用：滴滴／Dichloropropane-",
     "附表四開放資料多出未採用：／Dichloropropene",
-    "附表四開放資料多出未採用：／"
+    "附表四開放資料多出未採用：／",
+    "下載警告：附表一 PDF：FileNotFoundError: [Errno 2] No such file or directory: 'pdftotext'"
   ],
   "crosscheck_mismatches": [
     "附表一限值不同（採用消費者專區）：亞托敏／Azoxystrobin／其他(茶類)*／0.05 ppm；開放資料為 0.05* ppm",
@@ -185,5 +186,5 @@
   "primary_source": "consumer",
   "site_stale": true,
   "site_fetched_at": "2026-11-26T09:40:00+08:00",
-  "site_error": "SSLError: HTTPSConnectionPool(host='consumer.fda.gov.tw', port=443): Max retries exceeded with url: /Law/PesticideList.aspx?nodeID=520&tk=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)')))"
+  "site_error": "SSLError: HTTPSConnectionPool(host='consumer.fda.gov.tw', port=443): Max retries exceeded with url: /Law/PesticideList.aspx?nodeID=520&tk=1 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
 }
