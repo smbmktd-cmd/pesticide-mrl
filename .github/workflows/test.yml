@@ -19,8 +19,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 安裝測試套件
-        run: python -m pip install -r requirements.txt
+      - name: 安裝 PDF 文字工具與測試套件
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python -m pip install -r requirements.txt
       - name: 以消費者專區重建快照
         id: site
         if: github.event_name == 'pull_request'
@@ -40,6 +43,11 @@ jobs:
       - name: 把專區快照推回拉取請求
         if: github.event_name == 'pull_request' && steps.site.outcome == 'success'
         run: |
+          stale=$(python -c "import json; from pathlib import Path; print(json.loads(Path('site/data/meta.json').read_text(encoding='utf-8')).get('site_stale'))")
+          if [ "$stale" = "True" ]; then
+            echo "消費者專區本次無法連線，沿用既有快照，不推回拉取請求"
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data site/data
