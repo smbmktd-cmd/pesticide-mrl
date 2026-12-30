@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29T12:05:27+08:00",
+  "synced_at": "2026-12-30T10:21:53+08:00",
   "law_amended_on": "2026-04-21",
   "dataset_updated_at": null,
   "counts": {
@@ -19,6 +19,7 @@
     "附表一至附表四採用消費者專區；開放資料 CSV 只作交叉比對。",
     "附表一 Clothianidin＋竹筍 重複 2 列且限值相同，查詢採用一列",
     "開放資料 CSV 回應沒有 Last-Modified，資料集更新時間無法從表頭取得；請以法規修正日與本次同步時間為準。",
+    "未能下載全國法規資料庫條文，法規修正日缺漏",
     "附表一限值不同（採用消費者專區）：亞托敏／Azoxystrobin／其他(茶類)*／0.05 ppm；開放資料為 0.05* ppm",
     "附表一開放資料缺少（已補進消費者專區）：剋安勃／Chlorantraniliprole／十字花科小葉菜／3.0 ppm",
     "附表一開放資料缺少（已補進消費者專區）：陶斯松／Chlorpyrifos／茶類／2.0 ppm",
@@ -82,9 +83,11 @@
     "附表四開放資料缺少（已補進消費者專區）：滴滴／Dichloropropene",
     "附表四開放資料多出未採用：滴滴／Dichloropropane-",
     "附表四開放資料多出未採用：／Dichloropropene",
-    "附表四開放資料多出未採用：／"
+    "附表四開放資料多出未採用：／",
+    "下載警告：法規頁面：URLError: <urlopen error [Errno 101] Network is unreachable>"
   ],
   "crosscheck_mismatches": [
+    "未能下載全國法規資料庫條文，法規修正日缺漏",
     "附表一限值不同（採用消費者專區）：亞托敏／Azoxystrobin／其他(茶類)*／0.05 ppm；開放資料為 0.05* ppm",
     "附表一開放資料缺少（已補進消費者專區）：剋安勃／Chlorantraniliprole／十字花科小葉菜／3.0 ppm",
     "附表一開放資料缺少（已補進消費者專區）：陶斯松／Chlorpyrifos／茶類／2.0 ppm",
